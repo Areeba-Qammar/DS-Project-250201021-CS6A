@@ -1,0 +1,17 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Bulk generated datasets (reproducible via data_scripts/generate_traces.py)
+data_scripts/generated/
+
+# OS / IDE clutter
+.vscode/
+.DS_Store
+Thumbs.db
